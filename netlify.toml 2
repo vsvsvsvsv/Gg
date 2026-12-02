@@ -1,0 +1,9 @@
+# CYONIROT 3.0.6 iPhone GitHub-to-Netlify bootstrap
+# Keep this file beside CYONIROT306_REPAIRED 2.zip in the repository root.
+[build]
+  command = "python3 -c \"import zipfile; z=zipfile.ZipFile('CYONIROT306_REPAIRED 2.zip'); z.extractall('.'); z.close()\""
+  publish = "public"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
