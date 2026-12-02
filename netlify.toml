@@ -1,0 +1,11 @@
+# CYONIROT 3.0.6 iPhone GitHub-to-Netlify bootstrap
+# Place this file at the root of the PRIVATE GitHub repository alongside
+# CYONIROT306_REPAIRED.zip. Netlify extracts the source in
+# its cloud build; no command-line work is required on the iPhone.
+[build]
+  command = "python3 -c \"import zipfile; z=zipfile.ZipFile('CYONIROT306_REPAIRED.zip'); z.extractall('.'); z.close()\""
+  publish = "public"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
